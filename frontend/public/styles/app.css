@@ -1,0 +1,21 @@
+@import './form.css';
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&display=swap'); 
+
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Catamaran', sans-serif;
+  font-weight: 500;
+  color: #f9f9f9;
+  background-color: #f9f9f9;
+}
+
+.error-message{ 
+  position : absolute;
+  color: #ff4d4f;
+  font-size: 1rem;
+  margin-top: 0.5rem; 
+  position: absolute;
+  bottom: 1rem;
+  left: 42%;
+}
